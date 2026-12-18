@@ -71,7 +71,7 @@
   <tr>
     <td align="center"><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=ts,react,materialui,vite&theme=dark" height="44" alt="TypeScript, React, Material UI, Vite">
+      <img src="https://skillicons.dev/icons?i=ts,react,materialui,vite,electron,astro&theme=dark" height="44" alt="TypeScript, React, Material UI, Vite, Electron, Astro">
     </td>
   </tr>
   <tr>
@@ -98,8 +98,10 @@
 ## 🧪 Side projects
 
 <p align="center">
-  <a href="https://github.com/MentTea/deal-radar"><img src="assets/cards/deal-radar.svg" width="49%" alt="DealRadar"></a>
-  <a href="https://github.com/MentTea/multi-scraper-service"><img src="assets/cards/multi-scraper.svg" width="49%" alt="multi-scraper-service"></a>
+  <a href="https://dealradar.one"><img src="assets/cards/deal-radar.svg?v=2" width="49%" alt="DealRadar — used car alerts in Telegram"></a>
+  <img src="assets/cards/dealradar-hub.svg" width="49%" alt="DealRadar Hub — desktop control hub">
+  <img src="assets/cards/multi-scraper.svg?v=2" width="49%" alt="multi-scraper-service — stateless extraction gateway">
+  <img src="assets/cards/text-translator.svg" width="49%" alt="text-translator-service — self-hosted machine translation">
 </p>
 
 ## 📊 GitHub activity

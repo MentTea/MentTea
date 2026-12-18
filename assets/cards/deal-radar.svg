@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-labelledby="t d">
   <title id="t">DealRadar</title>
-  <desc id="d">Define a search once in a guided Telegram dialog; the engine polls marketplaces, stores what is new and sends one digest per cycle. Tech: Spring Boot, PostgreSQL, Flyway, Telegram.</desc>
+  <desc id="d">Set a filter once in the Telegram Mini App; the engine watches nine marketplaces in 14 countries and reports new listings and price drops. Tech: Java 25, Spring Boot 4, PostgreSQL, React.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2019"/><stop offset="1" stop-color="#08110d"/></linearGradient>
     <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ff5c9"/><stop offset="1" stop-color="#22b8a6"/></linearGradient>
@@ -24,16 +24,16 @@
   <rect x="28" y="28" width="48" height="48" rx="13" fill="url(#tile)"/>
   <path transform="translate(38 38)" d="M12 3a9 9 0 1 0 9 9 M12 7a5 5 0 1 0 5 5 M12 12l7-7 M12 12h.01" fill="none" stroke="#0b1813" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="92" y="38" class="sans" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#f2b84b">PET PROJECT</text>
+  <text x="92" y="38" class="sans" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#f2b84b">PET PROJECT · CLOSED BETA</text>
   <text x="92" y="61" class="sans" font-size="21" font-weight="700" fill="#eafaf2">DealRadar</text>
-  <text x="92" y="80" class="sans" font-size="13.5" fill="#7fa894">Marketplace watcher → Telegram</text>
+  <text x="92" y="80" class="sans" font-size="13.5" fill="#7fa894">Used car alerts in Telegram · dealradar.one</text>
 
-  <text x="28" y="120" class="sans" font-size="14.5" fill="#c7e6d6">Define a search once in a guided Telegram dialog; the</text>
-  <text x="28" y="142" class="sans" font-size="14.5" fill="#c7e6d6">engine polls marketplaces, stores what is new and sends</text>
-  <text x="28" y="164" class="sans" font-size="14.5" fill="#c7e6d6">one digest per cycle.</text>
+  <text x="28" y="120" class="sans" font-size="14.5" fill="#c7e6d6">Set a filter once in the Telegram Mini App; the engine</text>
+  <text x="28" y="142" class="sans" font-size="14.5" fill="#c7e6d6">watches nine marketplaces in 14 countries and reports new</text>
+  <text x="28" y="164" class="sans" font-size="14.5" fill="#c7e6d6">listings and price drops.</text>
 
-  <rect x="28" y="198" width="103" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="79.5" y="215.5" text-anchor="middle" class="chip">Spring Boot</text>
-  <rect x="139" y="198" width="96" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="187" y="215.5" text-anchor="middle" class="chip">PostgreSQL</text>
-  <rect x="243" y="198" width="66" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="276" y="215.5" text-anchor="middle" class="chip">Flyway</text>
-  <rect x="317" y="198" width="81" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="357.5" y="215.5" text-anchor="middle" class="chip">Telegram</text>
+  <rect x="28" y="198" width="74" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="65" y="215.5" text-anchor="middle" class="chip">Java 25</text>
+  <rect x="110" y="198" width="118" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="169" y="215.5" text-anchor="middle" class="chip">Spring Boot 4</text>
+  <rect x="236" y="198" width="96" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="284" y="215.5" text-anchor="middle" class="chip">PostgreSQL</text>
+  <rect x="340" y="198" width="59" height="26" rx="13" fill="#3ddc97" fill-opacity=".1" stroke="#3ddc97" stroke-opacity=".35"/><text x="369.5" y="215.5" text-anchor="middle" class="chip">React</text>
 </svg>

@@ -24,7 +24,7 @@
   <rect x="28" y="28" width="48" height="48" rx="13" fill="url(#tile)"/>
   <path transform="translate(38 38)" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18 M3 12h18 M12 3c3.2 3 3.2 15 0 18 M12 3c-3.2 3-3.2 15 0 18" fill="none" stroke="#0b1813" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="92" y="38" class="sans" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#f2b84b">PET PROJECT</text>
+  <text x="92" y="38" class="sans" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#f2b84b">PET PROJECT · DEALRADAR</text>
   <text x="92" y="61" class="sans" font-size="21" font-weight="700" fill="#eafaf2">multi-scraper-service</text>
   <text x="92" y="80" class="sans" font-size="13.5" fill="#7fa894">Stateless extraction gateway</text>
 
